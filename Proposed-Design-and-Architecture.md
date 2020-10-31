@@ -41,6 +41,43 @@ These services can be orchestrated/choreographed using concepts like service mes
 * Multi-factor authentication  
 
 
+### Technology Stack/ Platform/Tools
+
+**Application:**
+1. Spring Boot
+2. Java 11
+3. Spring Data JPA
+4. Spring Data REST
+5. Spring AOP
+6. Spring Integration/Apache camel - (different protocol adapter, data conversions, message format conversions)
+7. Resilienc4j
+8. Lombok 
+9. JSR 303 - Validation 
+10. Jackson JSON
+11. Spring Batch (for background, data processing etc)
+12. Apache Kafka
+13. Active MQ (for asynchronous behaviour/publish-subscribe/content-routing)
+14. OAuth & OpenId (required for authentication and authorization)
+15. Swagger with Open API Specification (WAML)
+16. SOAP UI/Postman - API testing and automation
+17. Flyway - database migrations
+
+**Database:**
+1. Oracle
+2. Cassandra/Infinispan/Hazelcast/WebsphereXtreamScale/Redis - Caching Solution
+
+**Runtime:**
+1. Tomcat/Jetty
+2. Docker Container
+3. Kubernetes
+
+**Infrastructure:**
+1. ELK- grafana - for Log monitoring
+2. Promptheous - alterting and notification
+3. Openshift Platform (internally uses K8s)
+4. IBM API connect (service catalog, authentication, authorization, api monitoring, metrics, API Gateway)
+
+
 ## Strengths & Drawbacks
 
 Strengths:
