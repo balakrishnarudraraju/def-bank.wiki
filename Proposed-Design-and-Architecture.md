@@ -5,6 +5,23 @@
 * Implementation must be resilient and with zero downtime
 * Implementation must consider potential variations in security and data handling requirements owing to local regulations and data protection laws
 
+## Enterprise Architecture
+
+Suggesting to transform the whole enterprise architecture from Monolith and legacy systems to Microservice and Modern systems. This shall not be done in all at once type conversion. Proposing to change the whole enterprise architecture components with 2 or 3 transition architectures.
+
+**Transition 1:**
+1. Use microservice Architecture and Domain Driven Design (DDD) approaches for any new systems development.
+2. Develop the adapter or converters wherever applicable to integrate with old existing systems which cannot be changed to Microservice architecture for now.
+3. Have a plan to convert those legacy systems as part of modernization.
+
+**Transition 2:**
+1. Plan to have at max of 50:50 share of old and new systems in place and have it running seamlessly.
+
+**Transition 3 (Target Architecture):**
+1. Have all the legacy systems converted to modern infrastructure as per the current enterprise architecture standards.
+
+
+
 ## Technical Architecture
 
 **Design Considerations:**
