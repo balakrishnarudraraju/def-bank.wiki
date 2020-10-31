@@ -80,3 +80,16 @@ All the 'command' APIs will be supported by HTTP POST method. 'query' APIs will 
 /payment/q/getPaymentStatus
 
 /payment/q/listOfPayments
+
+
+### API Response structure:
+
+{
+  "status": "" //OK - success, FAIL- failure
+  "code" : "" //4 digits number to represent the error code. For successful response, status will be OK, code will be zero (0). for error responses, code shall be filled with a value of 4 digits number.
+  "message" : "" //represents the one line message for success or failure.
+  "data" : "" // successful responses, data returned from the server.
+  "traceId": //server side generated unique number for tracking purpose, timestamp also can be used for the same. 
+}
+
+
