@@ -1,5 +1,3 @@
-Welcome to the def-bank wiki!
-
 ## Proposed List of APIs:
 
 Below are the list of APIs proposed for managing accounts and payment area of DEF mobile only bank. These are majorly for the mobile client and to serve majorly for the customer/user. Apart from these, there might be many other APIs needed for internal systems integration and back office, reporting to regulators, compliance etc. 
