@@ -5,7 +5,7 @@
 * Implementation must be resilient and with zero downtime
 * Implementation must consider potential variations in security and data handling requirements owing to local regulations and data protection laws
 
-## Architecture Proposal.
+## Technical Architecture
 
 **Design Considerations:**
 
