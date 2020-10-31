@@ -5,10 +5,9 @@
 * Implementation must be resilient and with zero downtime
 * Implementation must consider potential variations in security and data handling requirements owing to local regulations and data protection laws
 
+## Architecture Proposal.
 
-Architecture Proposal.
-
-Design Considerations:
+**Design Considerations:**
 
 1. Business Growth/Expansion
 2. Multi-tenant/country/lingual/currency
@@ -16,13 +15,11 @@ Design Considerations:
 4. Zero downtime
 5. Varying security and data handling requirements
 
-As the existing infrastructure and systems are tightly coupled and there is very less chance for making them scalable, proposal is to go with microservice architecture by following the domain driven design principles. Micro service architectural pattern gives the flexibility to manage the system as many small components and each component/services life cycle shall not impact other much. 
+As the existing infrastructure and systems are tightly coupled and there is very less chance for making them scalable, proposal is to go with Microservice architecture by following the domain driven design principles. Micro service architectural pattern gives the flexibility to manage the system as many small components and each component/services life cycle shall not impact other much. 
 
 To support expected scalability, these microservices shall be developed using CI/CD practices and deployed using containers. The container orchestration platform gives us the scalability and elasticity to increase/decrease system resources depends on the need. 
 
 These services can be orchestrated/choreographed using concepts like service mesh. Can be secured/consolidated/load balanced using API gateway.
-
-
 
 ### Security:
 
