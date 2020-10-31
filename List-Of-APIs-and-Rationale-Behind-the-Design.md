@@ -18,7 +18,7 @@ This proposal is CQRS ready, if we plan to change the services side components i
 
 All the 'command' APIs will be supported by HTTP POST method. 'query' APIs will be both GET and POST depends on the data it carries to the service end. 
 
-These APIs shall be exposed to consumers as **http://domain-dot-com/app-name/api/v0.x/account/c/applyForAnAccount**
+These APIs shall be exposed to consumers as **//domain-dot-com/app-name/api/v0.x/account/c/applyForAnAccount**
 
 ### Org/Bank:
 
