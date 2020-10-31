@@ -1,4 +1,4 @@
-``## Proposed List of APIs:
+## Proposed List of APIs:
 
 Below are the list of APIs proposed for managing accounts and payment area of DEF mobile only bank. These are majorly for the mobile client and to serve majorly for the customer/user. Apart from these, there might be many other APIs needed for internal systems integration and back office, reporting to regulators, compliance etc. 
 
@@ -18,7 +18,7 @@ This proposal is CQRS ready, if we plan to change the services side components i
 
 All the 'command' APIs will be supported by HTTP POST method. 'query' APIs will be both GET and POST depends on the data it carries to the service end. 
 
-These APIs shall be exposed to consumers as **//domain-dot-com/app-name/api/v0.x/account/c/applyForAnAccount**
+These APIs shall be exposed to consumers as **http//domain-dot-com/app-name/api/v0.x/account/c/applyForAnAccount** [colon missed after http intentional]
 
 ### Org/Bank:
 
