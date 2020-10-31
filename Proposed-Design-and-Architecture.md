@@ -103,6 +103,7 @@ Strengths:
 3. Infrastructure cost can be minimized by utilizing the resources as and when needed.
 4. Can manage the systems with zero downtime by following blue/green deployments.
 5. Negligible Single Point Of Failures (SPOFs)
+6. No vendor lock-in for platform selection (can run on-premise, on-cloud, hybrid cloud as well)
 
 
 Drawbacks:
