@@ -97,7 +97,7 @@ These services can be orchestrated/choreographed using concepts like service mes
 ## NFR & Scalable
 
 * Cache at different levels of the system (web level, application level, database level - enterprise cache)
-* Following the CQRS patterns - give the flexibility to fine tune the system behavior between read & write services
+* Following the CQRS & Event Sourcing patterns - give the flexibility to fine tune the system behavior between read & write services and snapshot data availability
 * Spin on/off the more instances of services as per the load on the systems
 * Consider the security and performance criteria from the very beginning of the system development
 * Having asynchronous messaging pattern to reduce the wait time between system 
