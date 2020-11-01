@@ -94,6 +94,15 @@ These services can be orchestrated/choreographed using concepts like service mes
 3. Openshift Platform (internally uses K8s)
 4. IBM API connect (service catalog, authentication, authorization, api monitoring, metrics, API Gateway)
 
+## NFR & Scalable
+
+* Cache at different levels of the system (web level, application level, database level - enterprise cache)
+* Following the CQRS patterns - give the flexibility to fine tune the system behavior between read & write services
+* Spin on/off the more instances of services as per the load on the systems
+* Consider the security and performance criteria from the very begining of the system development
+* Having asychronous messaging pattern to reduce the wait time between system 
+* Circuit breaker pattern/timeouts/retry patterns to avoid the cascading failures of services.
+
 
 ## Strengths & Drawbacks
 
